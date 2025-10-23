@@ -41,3 +41,20 @@ main {
     list-style-type: square;
     padding-left: 1.5rem;
   }
+  footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  /* Responsive básico */
+  @media (max-width: 600px) {
+    header {
+      flex-direction: column;
+    }
+    nav a {
+      display: block;
+      margin: 0.5rem 0;
+    }
+  }

@@ -12,3 +12,20 @@ boton.addEventListener("click", () => {
   boton.textContent = "¡Gracias por hacer clic!";
   alert("¡Botón presionado!");
 });
+const form = document.getElementById("formulario");
+const mensaje = document.getElementById("mensaje");
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const nombre = document.getElementById("nombre").value.trim();
+  const correo = document.getElementById("correo").value.trim();
+
+  if (nombre === "" || correo === "") {
+    mensaje.textContent = "Por favor completa todos los campos.";
+    mensaje.style.color = "red";
+  } else {
+    mensaje.textContent = "Formulario enviado correctamente.";
+    mensaje.style.color = "green";
+    form.reset();
+  }
+});

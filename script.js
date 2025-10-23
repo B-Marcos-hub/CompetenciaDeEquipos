@@ -7,3 +7,8 @@ window.addEventListener("scroll", () => {
     header.style.backgroundColor = "#0b6efd";
   }
 });
+const boton = document.getElementById("btnAccion");
+boton.addEventListener("click", () => {
+  boton.textContent = "¡Gracias por hacer clic!";
+  alert("¡Botón presionado!");
+});

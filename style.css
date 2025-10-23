@@ -5,3 +5,23 @@ body {
     background: #f4f4f4;
     color: #333;
   }
+  header {
+  background-color: #0b6efd;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+nav a:hover {
+  text-decoration: underline;
+}

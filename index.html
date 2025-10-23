@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8" />
   <link rel="stylesheet" href="style.css">
-  <script src="script.js"></script>
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Mi Página Web</title>
 </head>
@@ -18,7 +17,8 @@
       </header>
       <main>
         <section id="about">
-          <h2>Sobre Nosotros</h2>
+            <button id="btnAccion">Haz clic aquí</button>
+            <h2>Sobre Nosotros</h2>
           <p>Somos un equipo desarrollando una página web colaborativa.</p>
         </section>
       
@@ -29,6 +29,13 @@
             <li>Desarrollo Frontend</li>
             <li>Soporte y mantenimiento</li>
           </ul>
+          <form id="formulario">
+            <input type="text" id="nombre" placeholder="Tu nombre">
+            <input type="email" id="correo" placeholder="Tu correo">
+            <button type="submit">Enviar</button>
+            <p id="mensaje"></p>
+          </form>
+          
         </section>
       </main>
       <footer>
@@ -39,5 +46,6 @@
           <a href="#">LinkedIn</a>
         </p>
       </footer>
+    <script src="script.js"></script>
 </body>
 </html>
